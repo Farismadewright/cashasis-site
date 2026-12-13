@@ -444,3 +444,13 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - GSC November12–December9:786 impressions/0 clicks/position26.30. GA4 original Organic Search blog3 sessions/key events0; validated sellers, agreements and funded retained GP unavailable. No joined funnel or sustained ranking claim.
 - Keep existing-page improvements before additional volume: Missouri City query/page roles, insurance-guide discovery, Houston fire-page semantic overlap and inherited/foreclosure/tax variant review. Specific approval and rollback required for live changes. November remains partial pending December13 attribution reassessment.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-12.json`.
+
+
+### December 13, 2026 — November acquisition review completed
+
+- November:19 published;56 candidate HOLD decisions across thirty daily logs (repeated candidate reviews included). Today0 published/1 held because required GHL seller review still returns internal errors.
+- Full November versus full October:888 versus1099 GSC impressions,1 versus4 clicks, CTR0.113% versus0.364%, aggregate position27.75 versus40.89. Different month lengths and changing query cohorts limit conclusions; per-day evidence retained.
+- GA4 original Organic Search:5 versus17 site sessions;1 versus8 blog sessions; key events0. One CTA click is intermediate. Validated sellers, qualified leads, agreements and funded retained GP remain unavailable.
+- Existing-content priorities: Missouri City general/vacancy query roles; scoped tax/inherited/nonindexed quality and link review; insurance and mortgage-release seller paths. No automatic lengthening, live rewrite, consolidation or manual indexing.
+- Twenty actual Google inspections complete:11 indexed and9 known CNI results unchanged; five due URLs retained for later under20/run cap. Current mixed-date indexed coverage209/226, including182/198 blogs, is not a month-end census. Historical October31 and November30 mixed-date snapshots retained separately.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-11-monthly.json` final December13 available-data review and `runs/2026-12-13.json`. Delivery awaits actual owner response; no extra dashboard or schedule.

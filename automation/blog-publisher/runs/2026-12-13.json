@@ -1,0 +1,1797 @@
+{
+  "runId": "native-daily-20261213T140815Z",
+  "fence": 67,
+  "day": "2026-12-13",
+  "published": 0,
+  "held": 1,
+  "unusedCapacity": 2,
+  "countMeaning": "One carried-forward candidate HOLD decision; unused capacity is not held articles.",
+  "candidates": [
+    {
+      "slug": "missing-deed-copy-before-selling-houston-house",
+      "intentKey": "houston-seller-missing-recorded-deed-copy-request-type-checklist",
+      "question": "Missing house paperwork: which recorded deed copy should I ask for before selling?",
+      "status": "HOLD",
+      "gate": "required_native_seller_voice_read",
+      "reason": "Required GHL read-only seller review returned internal errors on discovery and one corrective execution. Held before drafting/image generation; no current seller-voice pass claimed.",
+      "topicReview": "Distinct candidate, not yet drafted or cleared for release.",
+      "primaryKeyword": "missing deed copy before selling Houston house",
+      "supportingKeywords": [
+        "Harris County deed copy seller",
+        "certified versus plain deed copy",
+        "missing house sale paperwork"
+      ],
+      "nearestOverlaps": [
+        "/blog/property-deed-alert-before-selling-harris-county/",
+        "/blog/paid-off-mortgage-lien-release-houston/",
+        "/blog/sell-house-title-problems-houston/",
+        "/blog/existing-survey-when-selling-texas-house/"
+      ],
+      "substantiveDifference": "Potential focused missing-record-copy workflow: identify the exact requested instrument, match recording reference, confirm plain/certified/raised-seal format with reviewer and keep copy retrieval separate from ownership/title clearance. Alert guide covers suspicious name-match triage; mortgage guide loan release; survey guide boundary document; title page broad obstacles. Do not claim original deed is never required or a copy resolves title. Full article remains unwritten.",
+      "sources": [
+        {
+          "url": "https://www.cclerk.hctx.net/Applications/WebSearch/RP.aspx",
+          "title": "Harris County Clerk Real Property Document Search Portal",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Search fields include document number, recording dates and parties. Noncertified/certified copies and raised-seal distinction described; online records can lag or be incomplete.",
+          "method": "Current primary page read in native Work search; no document search involving private persons."
+        },
+        {
+          "url": "https://www.cclerk.hctx.net/RealProperty.aspx",
+          "title": "Harris County Clerk Real Property",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Harris County",
+          "claim": "Clerk records real-property instruments and provides certified/noncertified copies; copying an existing record and submitting an instrument for recording are distinct services.",
+          "method": "Current primary agency page read; no individual filing advice or fee promises drafted."
+        },
+        {
+          "url": "https://www.tdi.texas.gov/title/titlefaqs.html",
+          "title": "Texas Department of Insurance Title FAQ",
+          "verifiedAt": "2026-12-04",
+          "accessedAt": "2026-12-04",
+          "publicationDate": null,
+          "geography": "Texas",
+          "claim": "Title review examines public records; commitment and policy differ, and a commitment does not guarantee absence of problems.",
+          "method": "Current primary regulator page read; no individual title or insurance determination."
+        }
+      ],
+      "generationStarted": false,
+      "reservationRequired": false,
+      "reviewedAt": "2026-12-13T14:13:43.929723+00:00",
+      "carryForwardFrom": "automation/blog-publisher/holds/2026-12-12.json",
+      "sourceEvidenceNote": "Primary-source research retains the actual December 4 verification dates; it is not represented as fresh December 6 claim verification."
+    }
+  ],
+  "status": "HOLD_required_native_seller_review_unavailable",
+  "articles": [],
+  "mainAtStart": "ff7bcbb812c4acfc1954e59aecfcbb6c1874ee0b",
+  "activation": {
+    "mode": "production",
+    "unattendedProduction": true,
+    "freshNativeTestStatus": "pass"
+  },
+  "inventory": {
+    "eligibleURLs": 226,
+    "eligibleBlogs": 198,
+    "openPRs": [
+      {
+        "number": 27,
+        "title": "SEO batch 2: local city sections, as-is hub, and meta descriptions",
+        "head": "4075baff6869066eb97044b1fb84e31eb6b19820"
+      },
+      {
+        "number": 7,
+        "title": "Validation only: native unattended publisher end-to-end \u2014 do not merge",
+        "head": "d51156b167f9185ee003618ba25c5da026fd55b0"
+      },
+      {
+        "number": 6,
+        "title": "Validation only: native three-per-day blog engine \u2014 do not merge fixture",
+        "head": "67dedd005657230bd4ae327deab6059ce1fc9535"
+      },
+      {
+        "number": 5,
+        "title": "QA ONLY \u2014 isolated form feedback preview (do not merge)",
+        "head": "00ccbe0268e7536187f37149773aa99487976513"
+      }
+    ],
+    "preservedValidationPRs": [
+      5,
+      6,
+      7
+    ],
+    "dailySlotsConsumedBeforeRun": 0,
+    "publicationReservationsCreated": 0
+  },
+  "sellerVoice": {
+    "status": "unavailable_after_bounded_corrective_attempt",
+    "failureClass": "connector_internal_error",
+    "attempts": 2,
+    "mode": "read_only",
+    "rawDataRetained": false,
+    "permanentFailureOrReauthenticationNeed": "not_established"
+  },
+  "monitoring": {
+    "actualInspectionCalls": 20,
+    "successfulGoogleResults": 20,
+    "rows": [
+      {
+        "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-04T07:05:48Z",
+        "googleCanonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+        "userCanonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=Fo-lHZUjFPuZqgmAPpRepQ&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:27.40694+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-26T18:37:13Z",
+        "googleCanonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+        "userCanonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=VH15dx-llcDwW4dPg5Ti9g&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:27.499992+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-08-29T06:53:18Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=6FZO_hnJyZ7ba6nJuKxmwg&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:27.376114+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-02T02:23:24Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=Nq7yue9gohnmOVBLpuH9RQ&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:27.41878+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-17T00:51:34Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=7ZGcbST4pQxgvgMlFvHLpg&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:27.235978+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-02T09:53:24Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=oDOMgv75XAy-iJc50f0aMw&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:33.787243+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-27T01:30:18Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=q15zgyr76D9yiVvrzc3hDA&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:34.117458+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-26T21:06:55Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=zpPkFriIbJQiQrLdQZC9-w&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:33.938869+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-26T22:21:55Z",
+        "googleCanonical": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+        "userCanonical": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=uvBOwJrjdA2oT3YFHK2OEg&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:34.094984+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T23:55:34Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=gbp7jX9YGjO18RvIGd7_lQ&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:34.331261+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T19:48:10Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=vPw_6Hgo_d7t2HZoXplrHA&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:40.39966+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T22:30:42Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=8UtQI5wrF_pilRZrhdjJiw&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:40.656879+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T19:54:19Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=xpt9qP8ius5JMOGS9wLL0w&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:40.779353+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T21:09:27Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=9TLfOIxKVZNBFSH-NRRgeA&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:40.801451+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-13T18:07:33Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=aROeZh99T1iB5DX8DJpWHg&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:41.093552+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T19:08:11Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=foOIKWt7wwHrcAJa-uTE8Q&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:47.021365+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-08T03:00:17Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=gsio2d8wF6JWUXohxINlIw&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:47.31611+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-11-11T11:44:05Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=MuNzylJ1OGX8bcLACRQnKQ&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:47.369819+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T15:51:04Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=D24H19WjmSGB6V1MQ_fnOw&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:47.4362+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      },
+      {
+        "url": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-07T19:41:36Z",
+        "googleCanonical": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+        "userCanonical": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+        "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://www.cashasis.com/&id=WSdL-ChYQq4pLewloxSKEw&utm_medium=link&utm_source=api",
+        "source": "google_url_inspection",
+        "inspectedAt": "2026-12-13T14:09:47.698351+00:00",
+        "robotsTxtState": "ALLOWED",
+        "pageFetchState": "SUCCESSFUL"
+      }
+    ],
+    "technicalChecks": {
+      "rows": [
+        {
+          "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 583,
+          "verifiedAt": "2026-12-13T14:09:14.557270+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 410,
+          "verifiedAt": "2026-12-13T14:09:14.546935+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 552,
+          "verifiedAt": "2026-12-13T14:09:14.509358+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/skip-probate-affidavit-heirship-texas/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 545,
+          "verifiedAt": "2026-12-13T14:09:14.520360+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 563,
+          "verifiedAt": "2026-12-13T14:09:14.501052+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 400,
+          "verifiedAt": "2026-12-13T14:09:14.555562+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 532,
+          "verifiedAt": "2026-12-13T14:09:14.574027+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 397,
+          "verifiedAt": "2026-12-13T14:09:14.539095+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-inherited-house-harris-county/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 986,
+          "verifiedAt": "2026-12-13T14:09:19.479709+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-behind-on-taxes-houston/",
+            "/blog/sell-house-fast-missouri-city-tx/",
+            "/blog/sell-house-fast-missouri-city-tx/",
+            "/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 232,
+          "verifiedAt": "2026-12-13T14:09:19.348360+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-behind-on-taxes-houston/",
+            "/blog/sell-house-fast-pasadena-tx/",
+            "/blog/sell-house-fast-pasadena-tx/",
+            "/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 244,
+          "verifiedAt": "2026-12-13T14:09:18.836852+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-code-violations-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 259,
+          "verifiedAt": "2026-12-13T14:09:19.495344+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-my-house-fast-houston/",
+            "/blog/sell-house-code-violations-houston-question/",
+            "/blog/sell-code-violation-house-harris-county/",
+            "/blog/sell-house-needs-major-repairs-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 418,
+          "verifiedAt": "2026-12-13T14:09:19.552408+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/what-happens-back-taxes-when-you-sell/",
+            "/blog/sell-house-behind-on-taxes-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 297,
+          "verifiedAt": "2026-12-13T14:09:19.006229+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 437,
+          "verifiedAt": "2026-12-13T14:09:19.407501+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/selling-houston-house-roof-damage-repair-or-as-is/",
+            "/blog/sell-flood-damaged-house-houston/",
+            "/blog/selling-houston-house-open-insurance-claim/",
+            "/blog/mold-remediation-certificate-selling-texas-house/",
+            "/blog/stop-foreclosure-houston/",
+            "/blog/sell-house-fast-pasadena-tx/",
+            "/blog/sell-house-fast-humble-tx/",
+            "/blog/sell-house-fast-harris-county-tx/",
+            "/blog/sell-vacant-house-baytown-tx/",
+            "/blog/sell-inherited-house-baytown-tx/",
+            "/blog/sell-house-needs-repairs-baytown-tx/",
+            "/blog/sell-house-back-taxes-baytown-tx/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 795,
+          "verifiedAt": "2026-12-13T14:09:19.420025+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/hoa-resale-documents-texas-house-sale/",
+            "/blog/houston-flood-map-vs-house-flood-history/",
+            "/blog/houston-house-unpermitted-addition-records/",
+            "/blog/sell-vacant-house-houston/",
+            "/blog/vacant-house-insurance-while-selling-houston/",
+            "/blog/sell-rental-with-tenants-cypress-tx/",
+            "/blog/sell-inherited-house-cypress-tx/",
+            "/blog/sell-house-fast-tomball-tx/",
+            "/blog/sell-house-fast-katy-tx/",
+            "/blog/sell-house-fast-harris-county-tx/",
+            "/blog/sell-inherited-house-cypress-tx/",
+            "/blog/sell-rental-with-tenants-cypress-tx/",
+            "/blog/sell-house-needs-repairs-cypress-tx/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 768,
+          "verifiedAt": "2026-12-13T14:09:23.153708+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/sell-house-fast-missouri-city-tx/",
+            "/blog/sell-house-fast-sugar-land-tx/",
+            "/blog/sell-house-fast-katy-tx/",
+            "/blog/sell-tax-delinquent-house-fort-bend-county/",
+            "/blog/selling-fort-bend-house-septic-system/",
+            "/blog/selling-houston-area-house-private-water-well/",
+            "/blog/houston-flood-map-vs-house-flood-history/",
+            "/blog/hoa-resale-documents-texas-house-sale/",
+            "/blog/stop-foreclosure-houston/",
+            "/blog/sell-inherited-house-fort-bend-county/",
+            "/blog/sell-probate-house-fort-bend-county/",
+            "/blog/sell-tax-delinquent-house-fort-bend-county/",
+            "/blog/sell-my-house-fast-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 804,
+          "verifiedAt": "2026-12-13T14:09:23.135657+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/sell-preforeclosure-house-harris-county/",
+            "/blog/sell-probate-house-harris-county/",
+            "/blog/sell-inherited-house-harris-county/",
+            "/blog/sell-house-back-taxes-harris-county/",
+            "/blog/sell-house-liens-harris-county/",
+            "/blog/sell-code-violation-house-harris-county/",
+            "/blog/sell-house-fast-katy-tx/",
+            "/blog/sell-house-fast-cypress-tx/",
+            "/blog/sell-house-fast-tomball-tx/",
+            "/blog/sell-house-fast-spring-tx/",
+            "/blog/sell-house-fast-humble-tx/",
+            "/blog/sell-house-fast-pasadena-tx/",
+            "/blog/sell-house-fast-baytown-tx/",
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-my-house-fast-houston/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 535,
+          "verifiedAt": "2026-12-13T14:09:23.173079+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/sell-vacant-house-humble-tx/",
+            "/blog/sell-inherited-house-humble-tx/",
+            "/blog/sell-house-needs-repairs-humble-tx/",
+            "/blog/sell-house-back-taxes-humble-tx/",
+            "/blog/sell-house-without-cleanout-humble-tx/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 481,
+          "verifiedAt": "2026-12-13T14:09:23.086360+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/mineral-rights-selling-houston-house/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/mineral-rights-selling-houston-house/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-title-problems-houston/",
+            "/blog/selling-houston-house-easement/"
+          ],
+          "attributedCTACount": 3,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 635,
+          "verifiedAt": "2026-12-13T14:09:23.008600+00:00"
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/",
+          "http": 200,
+          "canonical": "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/",
+          "robotsAllowed": true,
+          "sitemap": true,
+          "hubLink": true,
+          "rss": true,
+          "schemaTypes": [
+            "BlogPosting",
+            "BreadcrumbList",
+            "FAQPage"
+          ],
+          "contextualInternalLinks": [
+            "/blog/sell-house-as-is-houston/",
+            "/blog/sell-house-without-repairs-houston/",
+            "/blog/sell-inherited-house-houston/",
+            "/blog/sell-house-needs-major-repairs-houston/",
+            "/blog/sell-house-fast-fort-bend-county-tx/",
+            "/blog/cash-offer-vs-listing-house-houston/",
+            "/understanding-your-cash-offer/",
+            "/blog/sell-inherited-house-missouri-city-tx/",
+            "/blog/sell-vacant-house-missouri-city-tx/",
+            "/blog/sell-house-back-taxes-missouri-city-tx/",
+            "/blog/sell-probate-house-fort-bend-county/",
+            "/blog/stop-foreclosure-houston/",
+            "/blog/sell-inherited-house-missouri-city-tx/",
+            "/blog/sell-vacant-house-missouri-city-tx/",
+            "/blog/sell-house-back-taxes-missouri-city-tx/"
+          ],
+          "attributedCTACount": 2,
+          "offerPath": true,
+          "canonicalExact": true,
+          "canonicalEquivalent": true,
+          "canonicalNote": "Declared URL retained verbatim; legacy non-blog trailing-slash variants are recorded, not silently rewritten.",
+          "technicalEligible": true,
+          "contentWords": 858,
+          "verifiedAt": "2026-12-13T14:09:23.056422+00:00"
+        }
+      ],
+      "sitemapURLs": [
+        "https://www.cashasis.com/",
+        "https://www.cashasis.com/3-things-sellers-dont-think-about/",
+        "https://www.cashasis.com/accessibility/",
+        "https://www.cashasis.com/after-you-sign/",
+        "https://www.cashasis.com/blog/",
+        "https://www.cashasis.com/blog/act-early-before-foreclosure/",
+        "https://www.cashasis.com/blog/backup-offer-under-contract-texas-house/",
+        "https://www.cashasis.com/blog/camera-doorbell-account-handoff-selling-houston-house/",
+        "https://www.cashasis.com/blog/cash-as-is-vs-listing/",
+        "https://www.cashasis.com/blog/cash-home-buyers-houston/",
+        "https://www.cashasis.com/blog/cash-house-sale-timeline-houston/",
+        "https://www.cashasis.com/blog/cash-offer-house-houston/",
+        "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+        "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+        "https://www.cashasis.com/blog/cash-offer-while-house-listed-houston/",
+        "https://www.cashasis.com/blog/delinquent-property-taxes-tax-suit-sale/",
+        "https://www.cashasis.com/blog/dont-let-back-taxes-take-property/",
+        "https://www.cashasis.com/blog/dont-live-in-area-vacant-property-risk/",
+        "https://www.cashasis.com/blog/dont-wait-to-sell-before-foreclosure/",
+        "https://www.cashasis.com/blog/empty-house-problems-dont-wait/",
+        "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/",
+        "https://www.cashasis.com/blog/federal-tax-lien-selling-houston-house/",
+        "https://www.cashasis.com/blog/fha-appraisal-repairs-selling-houston-house/",
+        "https://www.cashasis.com/blog/fha-partial-claim-selling-houston-house/",
+        "https://www.cashasis.com/blog/firpta-withholding-selling-houston-house/",
+        "https://www.cashasis.com/blog/fix-it-first-or-sell-as-is/",
+        "https://www.cashasis.com/blog/flood-insurance-policy-selling-houston-house/",
+        "https://www.cashasis.com/blog/form-1099-s-after-selling-houston-house/",
+        "https://www.cashasis.com/blog/foundation-report-before-selling-houston-house/",
+        "https://www.cashasis.com/blog/hcad-tax-value-vs-cash-offer-harris-county/",
+        "https://www.cashasis.com/blog/hoa-resale-documents-texas-house-sale/",
+        "https://www.cashasis.com/blog/home-warranty-plan-selling-houston-house/",
+        "https://www.cashasis.com/blog/houston-condo-special-assessment-sale-records/",
+        "https://www.cashasis.com/blog/houston-flood-map-vs-house-flood-history/",
+        "https://www.cashasis.com/blog/houston-house-unpermitted-addition-records/",
+        "https://www.cashasis.com/blog/houston-september-2026-market-selling-timeline/",
+        "https://www.cashasis.com/blog/houston-water-service-line-notice-selling-house/",
+        "https://www.cashasis.com/blog/how-cash-offer-house-works-houston/",
+        "https://www.cashasis.com/blog/how-fast-sell-house-cash-houston/",
+        "https://www.cashasis.com/blog/how-late-sell-before-foreclosure-texas/",
+        "https://www.cashasis.com/blog/inherited-house-probate-detroit/",
+        "https://www.cashasis.com/blog/inherited-property-cashasis-options/",
+        "https://www.cashasis.com/blog/inherited-property-leave-belongings-as-is/",
+        "https://www.cashasis.com/blog/inherited-property-not-the-problems/",
+        "https://www.cashasis.com/blog/low-lender-appraisal-selling-houston-house/",
+        "https://www.cashasis.com/blog/manufactured-house-land-ownership-records-houston/",
+        "https://www.cashasis.com/blog/mineral-rights-selling-houston-house/",
+        "https://www.cashasis.com/blog/mold-remediation-certificate-selling-texas-house/",
+        "https://www.cashasis.com/blog/mortgage-escrow-refund-after-selling-houston-house/",
+        "https://www.cashasis.com/blog/multiple-heirs-inherited-property-cashasis/",
+        "https://www.cashasis.com/blog/need-time-move-after-selling-houston-house/",
+        "https://www.cashasis.com/blog/one-heir-refuses-sell-house-texas/",
+        "https://www.cashasis.com/blog/options-before-foreclosure-sale/",
+        "https://www.cashasis.com/blog/paid-off-mortgage-lien-release-houston/",
+        "https://www.cashasis.com/blog/power-of-attorney-selling-houston-house/",
+        "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/",
+        "https://www.cashasis.com/blog/property-deed-alert-before-selling-harris-county/",
+        "https://www.cashasis.com/blog/property-tax-proration-selling-houston-house/",
+        "https://www.cashasis.com/blog/protect-house-sale-proceeds-wire-fraud/",
+        "https://www.cashasis.com/blog/replace-air-conditioner-before-selling-houston-house/",
+        "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/",
+        "https://www.cashasis.com/blog/sell-acreage-property-tomball-tx/",
+        "https://www.cashasis.com/blog/sell-before-foreclosure-sale/",
+        "https://www.cashasis.com/blog/sell-before-foreclosure-texas/",
+        "https://www.cashasis.com/blog/sell-code-violation-house-harris-county/",
+        "https://www.cashasis.com/blog/sell-fire-damaged-house-as-is-houston/",
+        "https://www.cashasis.com/blog/sell-fire-damaged-house-detroit/",
+        "https://www.cashasis.com/blog/sell-fire-damaged-house-houston/",
+        "https://www.cashasis.com/blog/sell-flood-damaged-house-houston/",
+        "https://www.cashasis.com/blog/sell-hoarder-house-houston/",
+        "https://www.cashasis.com/blog/sell-house-after-eviction-houston/",
+        "https://www.cashasis.com/blog/sell-house-as-is-houston/",
+        "https://www.cashasis.com/blog/sell-house-back-taxes-baytown-tx/",
+        "https://www.cashasis.com/blog/sell-house-back-taxes-harris-county/",
+        "https://www.cashasis.com/blog/sell-house-back-taxes-humble-tx/",
+        "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+        "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+        "https://www.cashasis.com/blog/sell-house-behind-on-taxes-detroit/",
+        "https://www.cashasis.com/blog/sell-house-behind-on-taxes-houston/",
+        "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+        "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+        "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+        "https://www.cashasis.com/blog/sell-house-during-divorce-detroit/",
+        "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+        "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-katy-question/",
+        "https://www.cashasis.com/blog/sell-house-fast-katy-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-missouri-city-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-montgomery-county-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-pasadena-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-pearland-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-spring-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-sugar-land-tx/",
+        "https://www.cashasis.com/blog/sell-house-fast-tomball-tx/",
+        "https://www.cashasis.com/blog/sell-house-for-cash-houston/",
+        "https://www.cashasis.com/blog/sell-house-foundation-problems-houston-question/",
+        "https://www.cashasis.com/blog/sell-house-foundation-problems-houston/",
+        "https://www.cashasis.com/blog/sell-house-liens-harris-county/",
+        "https://www.cashasis.com/blog/sell-house-multiple-owners-heirs-houston/",
+        "https://www.cashasis.com/blog/sell-house-needs-major-repairs-houston/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-cypress-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-humble-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-katy-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-pasadena-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-pearland-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/",
+        "https://www.cashasis.com/blog/sell-house-needs-repairs-sugar-land-tx/",
+        "https://www.cashasis.com/blog/sell-house-owner-died-texas/",
+        "https://www.cashasis.com/blog/sell-house-tax-lien-texas/",
+        "https://www.cashasis.com/blog/sell-house-title-problems-houston/",
+        "https://www.cashasis.com/blog/sell-house-with-liens-houston/",
+        "https://www.cashasis.com/blog/sell-house-with-tenants-houston/",
+        "https://www.cashasis.com/blog/sell-house-without-cleanout-humble-tx/",
+        "https://www.cashasis.com/blog/sell-house-without-realtor-houston/",
+        "https://www.cashasis.com/blog/sell-house-without-repairs-houston/",
+        "https://www.cashasis.com/blog/sell-houston-house-without-repairs/",
+        "https://www.cashasis.com/blog/sell-inherited-house-baytown-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-before-probate-texas/",
+        "https://www.cashasis.com/blog/sell-inherited-house-cypress-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+        "https://www.cashasis.com/blog/sell-inherited-house-fort-bend-county/",
+        "https://www.cashasis.com/blog/sell-inherited-house-harris-county-question/",
+        "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+        "https://www.cashasis.com/blog/sell-inherited-house-houston/",
+        "https://www.cashasis.com/blog/sell-inherited-house-humble-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-katy-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-missouri-city-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-montgomery-county/",
+        "https://www.cashasis.com/blog/sell-inherited-house-pasadena-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-pearland-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-spring-tx/",
+        "https://www.cashasis.com/blog/sell-inherited-house-sugar-land/",
+        "https://www.cashasis.com/blog/sell-inherited-house-tomball-tx/",
+        "https://www.cashasis.com/blog/sell-my-house-fast-houston/",
+        "https://www.cashasis.com/blog/sell-preforeclosure-house-harris-county/",
+        "https://www.cashasis.com/blog/sell-preforeclosure-house-montgomery-county/",
+        "https://www.cashasis.com/blog/sell-probate-house-fort-bend-county/",
+        "https://www.cashasis.com/blog/sell-probate-house-harris-county/",
+        "https://www.cashasis.com/blog/sell-probate-house-houston/",
+        "https://www.cashasis.com/blog/sell-probate-house-sugar-land-tx/",
+        "https://www.cashasis.com/blog/sell-property-with-back-taxes/",
+        "https://www.cashasis.com/blog/sell-property-with-delinquent-taxes/",
+        "https://www.cashasis.com/blog/sell-rental-property-spring-tx/",
+        "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+        "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+        "https://www.cashasis.com/blog/sell-rental-with-tenants-cypress-tx/",
+        "https://www.cashasis.com/blog/sell-rental-with-tenants-katy-tx/",
+        "https://www.cashasis.com/blog/sell-rental-with-tenants-pearland-tx/",
+        "https://www.cashasis.com/blog/sell-rental-with-tenants-texas/",
+        "https://www.cashasis.com/blog/sell-tax-delinquent-house-fort-bend-county/",
+        "https://www.cashasis.com/blog/sell-texas-house-with-property-tax-deferral/",
+        "https://www.cashasis.com/blog/sell-vacant-house-baytown-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+        "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+        "https://www.cashasis.com/blog/sell-vacant-house-humble-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-house-missouri-city-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-house-montgomery-county/",
+        "https://www.cashasis.com/blog/sell-vacant-house-pasadena-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-house-spring-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-house-tomball-tx/",
+        "https://www.cashasis.com/blog/sell-vacant-property-as-is-no-repairs/",
+        "https://www.cashasis.com/blog/selling-as-is-what-it-actually-means/",
+        "https://www.cashasis.com/blog/selling-fort-bend-house-septic-system/",
+        "https://www.cashasis.com/blog/selling-house-houston-historic-district/",
+        "https://www.cashasis.com/blog/selling-houston-area-house-private-water-well/",
+        "https://www.cashasis.com/blog/selling-houston-house-aluminum-wiring/",
+        "https://www.cashasis.com/blog/selling-houston-house-easement/",
+        "https://www.cashasis.com/blog/selling-houston-house-from-out-of-state-signing/",
+        "https://www.cashasis.com/blog/selling-houston-house-mortgage-forbearance/",
+        "https://www.cashasis.com/blog/selling-houston-house-neglected-pool/",
+        "https://www.cashasis.com/blog/selling-houston-house-open-heloc/",
+        "https://www.cashasis.com/blog/selling-houston-house-open-insurance-claim/",
+        "https://www.cashasis.com/blog/selling-houston-house-pending-property-tax-protest/",
+        "https://www.cashasis.com/blog/selling-houston-house-reverse-mortgage/",
+        "https://www.cashasis.com/blog/selling-houston-house-roof-damage-repair-or-as-is/",
+        "https://www.cashasis.com/blog/selling-houston-house-sba-disaster-loan-lien/",
+        "https://www.cashasis.com/blog/selling-houston-house-sewer-line-problem/",
+        "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/",
+        "https://www.cashasis.com/blog/selling-houston-house-suspected-asbestos/",
+        "https://www.cashasis.com/blog/selling-houston-house-tobacco-smoke-odor/",
+        "https://www.cashasis.com/blog/selling-houston-house-va-loan-assumption/",
+        "https://www.cashasis.com/blog/selling-pre-1978-houston-house-lead-paint/",
+        "https://www.cashasis.com/blog/skip-full-probate-affidavit-heirship-cashasis/",
+        "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+        "https://www.cashasis.com/blog/still-paying-unused-property/",
+        "https://www.cashasis.com/blog/stop-foreclosure-detroit/",
+        "https://www.cashasis.com/blog/stop-foreclosure-houston/",
+        "https://www.cashasis.com/blog/stop-paying-unused-property/",
+        "https://www.cashasis.com/blog/termite-report-before-selling-houston-house/",
+        "https://www.cashasis.com/blog/texas-as-is-sale-seller-disclosure-checklist/",
+        "https://www.cashasis.com/blog/texas-transfer-on-death-deed-selling-house/",
+        "https://www.cashasis.com/blog/understanding-your-pre-foreclosure-timeline/",
+        "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/",
+        "https://www.cashasis.com/blog/water-district-notice-selling-houston-area-house/",
+        "https://www.cashasis.com/blog/we-buy-houses-houston/",
+        "https://www.cashasis.com/blog/what-can-you-skip-selling-cash-as-is/",
+        "https://www.cashasis.com/blog/what-happens-back-taxes-when-you-sell/",
+        "https://www.cashasis.com/blog/when-to-transfer-utilities-selling-houston-house/",
+        "https://www.cashasis.com/careers/",
+        "https://www.cashasis.com/closing-timeline/",
+        "https://www.cashasis.com/compare-the-net/",
+        "https://www.cashasis.com/disclaimer/",
+        "https://www.cashasis.com/fix-it-or-sell-it/",
+        "https://www.cashasis.com/lending-partners/",
+        "https://www.cashasis.com/no-repairs-no-cleanup/",
+        "https://www.cashasis.com/privacy/",
+        "https://www.cashasis.com/referrals/",
+        "https://www.cashasis.com/seller-faq/",
+        "https://www.cashasis.com/seller-stories/back-taxes-handled/",
+        "https://www.cashasis.com/seller-stories/inherited-property-made-simple/",
+        "https://www.cashasis.com/seller-stories/no-pressure-understanding/",
+        "https://www.cashasis.com/seller-stories/sold-fast/",
+        "https://www.cashasis.com/seller-stories/straightforward-cash-sale/",
+        "https://www.cashasis.com/seller-stories/unwanted-property-sold-as-is/",
+        "https://www.cashasis.com/sms-tcpa/",
+        "https://www.cashasis.com/terms/",
+        "https://www.cashasis.com/the-cost-of-waiting/",
+        "https://www.cashasis.com/traditional-sale-requirements/",
+        "https://www.cashasis.com/understanding-your-cash-offer/",
+        "https://www.cashasis.com/why-sell-as-is/",
+        "https://www.cashasis.com/your-price-isnt-your-take-home/"
+      ],
+      "robots": "User-agent: *\nAllow: /\nDisallow: /agent-portal\n\nSitemap: https://www.cashasis.com/sitemap-index.xml\n",
+      "observedAt": "2026-12-13T14:09:23.179107+00:00"
+    },
+    "liveLinkChecks": {
+      "rows": [
+        {
+          "path": "/blog/cash-offer-vs-listing-house-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/hoa-resale-documents-texas-house-sale/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/houston-flood-map-vs-house-flood-history/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/houston-house-unpermitted-addition-records/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/mold-remediation-certificate-selling-texas-house/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-code-violation-house-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-flood-damaged-house-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-as-is-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-back-taxes-baytown-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-back-taxes-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-back-taxes-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-back-taxes-missouri-city-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-behind-on-taxes-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-code-violations-houston-question/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-code-violations-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-baytown-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-cypress-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-fort-bend-county-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-harris-county-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-katy-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-missouri-city-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-pasadena-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-spring-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-sugar-land-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-fast-tomball-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-liens-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-needs-major-repairs-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-needs-repairs-baytown-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-needs-repairs-cypress-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-needs-repairs-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-title-problems-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-without-cleanout-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-house-without-repairs-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-baytown-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-cypress-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-fort-bend-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-inherited-house-missouri-city-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-my-house-fast-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-preforeclosure-house-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-probate-house-fort-bend-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-probate-house-harris-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-rental-with-tenants-cypress-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-tax-delinquent-house-fort-bend-county/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-vacant-house-baytown-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-vacant-house-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-vacant-house-humble-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/sell-vacant-house-missouri-city-tx/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/selling-fort-bend-house-septic-system/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/selling-houston-area-house-private-water-well/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/selling-houston-house-easement/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/selling-houston-house-open-insurance-claim/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/selling-houston-house-roof-damage-repair-or-as-is/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/skip-probate-affidavit-heirship-texas/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/stop-foreclosure-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/vacant-house-insurance-while-selling-houston/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/blog/what-happens-back-taxes-when-you-sell/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/understanding-your-cash-offer/",
+          "http": 200,
+          "passed": true
+        },
+        {
+          "path": "/#offer",
+          "http": 200,
+          "passed": true
+        }
+      ],
+      "allPassed": true,
+      "noSubmission": true,
+      "verifiedAt": "2026-12-13T14:11:09.675989+00:00"
+    },
+    "deferredInspections": 5,
+    "boundedBacklog": [
+      "https://www.cashasis.com/blog/sell-house-fast-katy-question/",
+      "https://www.cashasis.com/blog/sell-house-fast-katy-tx/",
+      "https://www.cashasis.com/blog/sell-house-fast-montgomery-county-tx/",
+      "https://www.cashasis.com/blog/stop-foreclosure-detroit/",
+      "https://www.cashasis.com/blog/firpta-withholding-selling-houston-house/"
+    ],
+    "knownResultsUnchanged": true,
+    "contentReview": {
+      "reviewedAt": "2026-12-13T14:13:43.929723+00:00",
+      "scope": "Source titles/openings and seller decisions, live indexability/schema/link/offer checks; not fresh primary-source clearance of every legacy legal claim.",
+      "sourceReviews": [
+        {
+          "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-detroit/",
+          "source": "src/content/blog/cash-offer-vs-listing-house-detroit.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/cash-offer-vs-listing-house-houston/",
+          "source": "src/content/blog/cash-offer-vs-listing-house-houston.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-inherited-house-detroit/",
+          "source": "src/content/blog/sell-inherited-house-detroit.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-inherited-house-harris-county/",
+          "source": "src/content/blog/sell-inherited-house-harris-county.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-detroit/",
+          "source": "src/content/blog/sell-rental-property-tired-landlord-detroit.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-rental-property-tired-landlord-houston/",
+          "source": "src/content/blog/sell-rental-property-tired-landlord-houston.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-vacant-house-detroit/",
+          "source": "src/content/blog/sell-vacant-house-detroit.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-vacant-house-houston/",
+          "source": "src/content/blog/sell-vacant-house-houston.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/skip-probate-affidavit-heirship-texas/",
+          "source": "src/content/blog/skip-probate-affidavit-heirship-texas.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-back-taxes-missouri-city-tx/",
+          "source": "src/content/blog/sell-house-back-taxes-missouri-city-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-back-taxes-pasadena-tx/",
+          "source": "src/content/blog/sell-house-back-taxes-pasadena-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston-question/",
+          "source": "src/content/blog/sell-house-code-violations-houston-question.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-code-violations-houston/",
+          "source": "src/content/blog/sell-house-code-violations-houston.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-delinquent-property-taxes-texas/",
+          "source": "src/content/blog/sell-house-delinquent-property-taxes-texas.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-during-divorce-texas/",
+          "source": "src/content/blog/sell-house-during-divorce-texas.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-baytown-tx/",
+          "source": "src/content/blog/sell-house-fast-baytown-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-cypress-tx/",
+          "source": "src/content/blog/sell-house-fast-cypress-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-fort-bend-county-tx/",
+          "source": "src/content/blog/sell-house-fast-fort-bend-county-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-harris-county-tx/",
+          "source": "src/content/blog/sell-house-fast-harris-county-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        },
+        {
+          "url": "https://www.cashasis.com/blog/sell-house-fast-humble-tx/",
+          "source": "src/content/blog/sell-house-fast-humble-tx.md",
+          "scope": "Title/opening and seller decision reviewed, not full fresh legal/source clearance."
+        }
+      ],
+      "findings": [
+        "Nine known CNI results unchanged; existing link gaps and broad legal/business claims stay in scoped review. Indexability does not prove quality or Google cause.",
+        "Houston code-violation question/general pages, cash-vs-listing, inherited and foreclosure variants require semantic intent review before more volume.",
+        "Preserve October14 blog navigation, Houston speed and Harris back-tax source. No unauthorized live rewriting."
+      ],
+      "liveRewritePerformed": false,
+      "manualIndexingRequested": false
+    }
+  },
+  "coverage": {
+    "eligibleSitemapURLs": 226,
+    "eligibleBlogArticles": 198,
+    "retainedActualInspectionCoverage": 226,
+    "retainedActualBlogCoverage": 198,
+    "indexedTotal": 209,
+    "indexedBlogArticles": 182,
+    "unavailable": 0,
+    "latestObservationRange": [
+      "2026-11-14T14:47:02.485546+00:00",
+      "2026-12-13T14:09:47.698351+00:00"
+    ],
+    "basis": "Latest retained actual Google observations on mixed dates, not a same-day census or impression-derived count.",
+    "observedAt": "2026-12-13T14:13:43.929723+00:00",
+    "inventoryVerifiedAt": "2026-12-13T14:13:43.929723+00:00"
+  },
+  "monthlyReview": {
+    "period": "2026-11",
+    "status": "review_complete_available_data",
+    "record": "automation/blog-publisher/runs/2026-11-monthly.json",
+    "totals": {
+      "november": {
+        "clicks": 1,
+        "impressions": 888,
+        "ctr": 0.11261261261261261,
+        "avgPosition": 27.75,
+        "days": 30,
+        "organicSiteSessions": 5,
+        "organicBlogSessions": 1,
+        "keyEvents": 0,
+        "impressionsPerDay": 29.6,
+        "clicksPerDay": 0.03333333333333333,
+        "organicSessionsPerDay": 0.16666666666666666
+      },
+      "october": {
+        "clicks": 4,
+        "impressions": 1099,
+        "ctr": 0.3639672429481347,
+        "avgPosition": 40.88808007279345,
+        "days": 31,
+        "organicSiteSessions": 17,
+        "organicBlogSessions": 8,
+        "keyEvents": 0,
+        "impressionsPerDay": 35.45161290322581,
+        "clicksPerDay": 0.12903225806451613,
+        "organicSessionsPerDay": 0.5483870967741935
+      },
+      "changes": {
+        "impressions": {
+          "absolute": -211,
+          "percent": -19.199272065514105
+        },
+        "clicks": {
+          "absolute": -3,
+          "percent": -75.0
+        },
+        "organicSiteSessions": {
+          "absolute": -12,
+          "percent": -70.58823529411764
+        },
+        "organicBlogSessions": {
+          "absolute": -7,
+          "percent": -87.5
+        },
+        "impressionsPerDay": {
+          "absolute": -5.851612903225806,
+          "percent": -16.505914467697902
+        },
+        "organicSessionsPerDay": {
+          "absolute": -0.3817204301075269,
+          "percent": -69.6078431372549
+        },
+        "ctrPercentagePoints": -0.2513546303355221,
+        "averagePosition": -13.13808007279345
+      }
+    },
+    "published": 19,
+    "heldCandidateDecisions": 56,
+    "deliveryStatus": "prepared_for_current_owner_response_not_yet_confirmed"
+  },
+  "generation": "not_started_required_review_hold",
+  "buildPreviewRelease": "not_applicable_no_article_generated",
+  "externalPaidApiSpendUSD": 0,
+  "protectedSourceChanges": [],
+  "newAlerts": [],
+  "notification": "Deliver requested monthly review; suppress unchanged publishing/indexing alerts.",
+  "completedAt": "2026-12-13T14:13:43.929723+00:00"
+}
