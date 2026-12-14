@@ -1,0 +1,219 @@
+{
+  "weeklyHelper": {
+    "published": 0,
+    "held": 7,
+    "rejected": 0,
+    "sellerConcernTopics": 0,
+    "metrics": {
+      "impressions": null,
+      "clicks": null,
+      "organicSessions": null,
+      "uniqueSellerLeads": null,
+      "formSubmissions": null
+    },
+    "limitations": [
+      "impressions unavailable or incomplete",
+      "clicks unavailable or incomplete",
+      "organicSessions unavailable or incomplete",
+      "uniqueSellerLeads unavailable or incomplete",
+      "formSubmissions unavailable or incomplete"
+    ],
+    "leadConversionRate": null,
+    "note": "Only combine matching date windows and attribution scopes; event totals are not unique sellers."
+  },
+  "periodKey": "2026-W51",
+  "status": "partial_reporting_unavailable",
+  "reviewedAt": "2026-12-14T14:50:43.420890+00:00",
+  "publicationPeriod": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "publicationCounts": {
+    "published": 0,
+    "heldCandidateDecisions": 7,
+    "articles": [],
+    "dailyRuns": [
+      {
+        "day": "2026-12-07",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-07.json"
+      },
+      {
+        "day": "2026-12-08",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-08.json"
+      },
+      {
+        "day": "2026-12-09",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-09.json"
+      },
+      {
+        "day": "2026-12-10",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-10.json"
+      },
+      {
+        "day": "2026-12-11",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-11.json"
+      },
+      {
+        "day": "2026-12-12",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-12.json"
+      },
+      {
+        "day": "2026-12-13",
+        "published": 0,
+        "heldCandidateDecisions": 1,
+        "articles": [],
+        "record": "automation/blog-publisher/runs/2026-12-13.json"
+      }
+    ],
+    "topic": "Missing recorded deed-copy request/checklist held for required unavailable seller review. Seven decisions concern one carried candidate, not seven distinct article drafts."
+  },
+  "GSC": {
+    "current": null,
+    "previous": null,
+    "settledThrough": null,
+    "topQueries": null,
+    "pageComparisons": null,
+    "reason": {
+      "status": "unavailable_subscription_required",
+      "observedAt": "2026-12-14T14:50:43.420890+00:00",
+      "source": "Existing GSC Wizard connection",
+      "actualReads": [
+        "get_site_summary(days=7)",
+        "get_inspection_quota"
+      ],
+      "message": "Provider refused reads because no trial or active subscription. No renewal, purchase, upgrade, new service or paid workaround attempted.",
+      "directGoogleTools": "No direct GA4/Search Console tools exposed in current registry.",
+      "repeatProbing": false,
+      "urlInspectionCalls": 0,
+      "note": "Quota lookup refused; no URL was inspected. This is reporting-unavailable, not Google rejection/deindexing and not a publication gate."
+    }
+  },
+  "context28Days": {
+    "current": null,
+    "reason": "Current 28-day comparison unavailable; prior reports retained, not relabeled as current."
+  },
+  "GA4": {
+    "organicSiteSessions": null,
+    "organicBlogLandingSessions": null,
+    "CTAEvents": null,
+    "formStarts": null,
+    "generateLead": null,
+    "keyEvents": null,
+    "reason": "Existing provider states every tool call refused; no repeated expired-service probe. No direct connector exposed."
+  },
+  "validatedSellerLeads": null,
+  "qualifiedSellers": null,
+  "agreements": null,
+  "fundedRetainedGP": null,
+  "indexCoverage": {
+    "eligibleSitemapURLs": 226,
+    "eligibleBlogArticles": 198,
+    "retainedActualInspectionCoverage": 226,
+    "retainedActualBlogCoverage": 198,
+    "indexedTotal": 209,
+    "indexedBlogArticles": 182,
+    "unavailable": 0,
+    "latestObservationRange": [
+      "2026-11-14T14:47:02.485546+00:00",
+      "2026-12-13T14:09:47.698351+00:00"
+    ],
+    "basis": "Retained actual Google observations through December13; no new Google evidence December14. Mixed dates, not same-day census.",
+    "observedAt": "2026-12-13T14:13:43.929723+00:00",
+    "inventoryVerifiedAt": "2026-12-13T14:13:43.929723+00:00"
+  },
+  "inspectionBacklog": [
+    "https://www.cashasis.com/blog/existing-survey-when-selling-texas-house/",
+    "https://www.cashasis.com/blog/hoa-resale-documents-texas-house-sale/",
+    "https://www.cashasis.com/blog/houston-september-2026-market-selling-timeline/",
+    "https://www.cashasis.com/blog/protect-house-sale-proceeds-wire-fraud/",
+    "https://www.cashasis.com/blog/security-deposit-when-selling-texas-rental/",
+    "https://www.cashasis.com/blog/sell-code-violation-house-harris-county/",
+    "https://www.cashasis.com/blog/sell-house-back-taxes-harris-county/",
+    "https://www.cashasis.com/blog/sell-house-fast-katy-question/",
+    "https://www.cashasis.com/blog/sell-house-fast-katy-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-montgomery-county-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-pasadena-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-pearland-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-spring-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-sugar-land-tx/",
+    "https://www.cashasis.com/blog/sell-house-fast-tomball-tx/",
+    "https://www.cashasis.com/blog/sell-house-for-cash-houston/",
+    "https://www.cashasis.com/blog/sell-house-foundation-problems-houston-question/",
+    "https://www.cashasis.com/blog/sell-house-foundation-problems-houston/",
+    "https://www.cashasis.com/blog/sell-house-liens-harris-county/",
+    "https://www.cashasis.com/blog/sell-house-multiple-owners-heirs-houston/",
+    "https://www.cashasis.com/blog/sell-house-needs-major-repairs-houston/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-baytown-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-cypress-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-humble-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-katy-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-pasadena-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-pearland-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-spring-tx/",
+    "https://www.cashasis.com/blog/sell-house-needs-repairs-sugar-land-tx/",
+    "https://www.cashasis.com/blog/sell-house-owner-died-texas/",
+    "https://www.cashasis.com/blog/sell-house-tax-lien-texas/",
+    "https://www.cashasis.com/blog/sell-house-title-problems-houston/",
+    "https://www.cashasis.com/blog/selling-houston-house-solar-panels-contract-checklist/",
+    "https://www.cashasis.com/blog/texas-as-is-sale-seller-disclosure-checklist/",
+    "https://www.cashasis.com/blog/vacant-house-insurance-while-selling-houston/",
+    "https://www.cashasis.com/blog/firpta-withholding-selling-houston-house/",
+    "https://www.cashasis.com/blog/private-transfer-fee-selling-houston-house/"
+  ],
+  "actualGoogleInspections": 0,
+  "technicalEvidenceRecord": "automation/blog-publisher/runs/2026-12-14.json",
+  "recommendations": [
+    {
+      "priority": 1,
+      "scope": "Missouri City general-sale/vacancy roles",
+      "retainedEvidence": "November general113 impressions/position15.42 and vacant67/28.78, zero clicks; actual November query appears at both URLs. Source: December13 completed November report, not current-week data.",
+      "freshSourceReview": "General page targets direct sale; vacancy page repeats broad purchase process and has a short carrying-cost section. It already links to the general and Houston vacancy pages. Review vacancy-specific seller decisions and snippet fit; shared queries alone do not prove harmful cannibalization.",
+      "action": "Scoped proposal before more city variants; no automatic rewrite, lengthening or consolidation."
+    },
+    {
+      "priority": 2,
+      "scope": "Houston/Texas tax and known nonindexed pages",
+      "retainedEvidence": "November Houston tax30 impressions/position12.2; statewide delinquent tax45/14.78; zero clicks. Not current-week metrics.",
+      "freshSourceReview": "Houston opening/FAQ uses broad sale/proceeds/timing assurances; statewide page is more conditional. Review legal stage, sufficient proceeds and closing feasibility using fresh primary sources before any approved change. Preserve differentiated Harris County tax and Houston speed pages.",
+      "action": "Prioritize specific factual and meaningful-link proposals; no causal Google diagnosis or unapproved live edits."
+    },
+    {
+      "priority": 3,
+      "scope": "Vacancy insurance and mortgage release support guides",
+      "retainedEvidence": "November insurance23 impressions/position20.61; mortgage release32/12.63. Tiny samples, not a sustained gain.",
+      "freshSourceReview": "Both openings give a practical document/policy check and distinguish professional review from an offer. Preserve that specific intent and review contextual upward links and snippet/query fit.",
+      "action": "Existing-content review before more volume; no automatic lengthening or indexing request."
+    }
+  ],
+  "limitations": [
+    "Fresh settled seven-day/prior-seven and 28-day comparisons cannot be completed; all missing current metrics null, not zero.",
+    "November evidence remains explicitly dated and is not this week's ranking or traffic performance.",
+    "Google reporting outage is optional for publishing; required GHL seller review is the publishing HOLD.",
+    "Raw events do not establish deduplicated organic sellers or funded GP.",
+    "No new inspection means no new Google regression or recovery claim."
+  ],
+  "retryInNextExistingRun": true,
+  "remainingReview": [
+    "Fresh available settled GSC/GA4 comparisons and actual due Google inspections when existing approved read-only access is available without spending."
+  ],
+  "deliveryStatus": "prepared_for_current_owner_response_not_yet_confirmed",
+  "evidenceWorkflow": "Existing organic-seller-intent-map and Lead Acquisition Engine/COO, no extra dashboard or schedule."
+}

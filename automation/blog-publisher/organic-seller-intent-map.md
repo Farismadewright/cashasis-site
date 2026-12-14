@@ -454,3 +454,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Existing-content priorities: Missouri City general/vacancy query roles; scoped tax/inherited/nonindexed quality and link review; insurance and mortgage-release seller paths. No automatic lengthening, live rewrite, consolidation or manual indexing.
 - Twenty actual Google inspections complete:11 indexed and9 known CNI results unchanged; five due URLs retained for later under20/run cap. Current mixed-date indexed coverage209/226, including182/198 blogs, is not a month-end census. Historical October31 and November30 mixed-date snapshots retained separately.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-11-monthly.json` final December13 available-data review and `runs/2026-12-13.json`. Delivery awaits actual owner response; no extra dashboard or schedule.
+
+
+### December14,2026 — weekly acquisition evidence with reporting gap
+
+- December7–13:0published/7candidate HOLD decisions, all repeated review of the carried missing-recorded-deed-copy question. Today0published/1held; required GHL readonly review still returns internal errors after one corrective attempt.
+- Existing Google provider now refuses reads with subscription_required. No purchase/renewal/upgrade or repeated expired-service probing; direct Google tools unavailable. Current seven-day/prior-seven,28-day,GA4 and URL Inspection evidence unavailable, not zero or deindexed. Due inspection backlog retained in runtime monitoring checkpoint.
+- Retained November evidence from completed December13 review continues to prioritize Missouri City vacancy/general intent roles, scoped Houston/Texas tax factual/link review, insurance and mortgage-release seller paths. Current source review retained; no new current ranking or organic-seller outcome claim. No live rewrite, automatic lengthening, consolidation or manual indexing.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-W51-weekly.json` partial reporting review and `runs/2026-12-14.json`. Retry missing reporting in the same existing task when approved access is available without spending. November owner report delivery confirmed from actual December13 response; no repeat monthly notification.
