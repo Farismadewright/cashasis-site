@@ -462,3 +462,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Existing Google provider now refuses reads with subscription_required. No purchase/renewal/upgrade or repeated expired-service probing; direct Google tools unavailable. Current seven-day/prior-seven,28-day,GA4 and URL Inspection evidence unavailable, not zero or deindexed. Due inspection backlog retained in runtime monitoring checkpoint.
 - Retained November evidence from completed December13 review continues to prioritize Missouri City vacancy/general intent roles, scoped Houston/Texas tax factual/link review, insurance and mortgage-release seller paths. Current source review retained; no new current ranking or organic-seller outcome claim. No live rewrite, automatic lengthening, consolidation or manual indexing.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-W51-weekly.json` partial reporting review and `runs/2026-12-14.json`. Retry missing reporting in the same existing task when approved access is available without spending. November owner report delivery confirmed from actual December13 response; no repeat monthly notification.
+
+
+### December15,2026 — retained acquisition review
+
+-0published/1candidate held before generation: required GHL readonly review returned internal errors on discovery and one corrective execution; no private seller data retained.
+- Retained December14 Google subscription refusal; no repeated expired-service probing, purchases or exposed direct Google tools. Current comparisons and inspections unavailable, not zero or deindexing. Actual observations/history preserved and all due work retained in bounded runtime queue.
+- Current source review supports existing priorities from dated November evidence: Missouri City general/vacancy roles, scoped tax factual/link review, insurance/mortgage-release seller paths. No automatic lengthening, unapproved live rewrite, consolidation or manual indexing.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-15.json`; W51 remains partial and retryable. Actual December14 partial owner report delivery confirmed, no duplicate alert or dashboard.
