@@ -470,3 +470,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Retained December14 Google subscription refusal; no repeated expired-service probing, purchases or exposed direct Google tools. Current comparisons and inspections unavailable, not zero or deindexing. Actual observations/history preserved and all due work retained in bounded runtime queue.
 - Current source review supports existing priorities from dated November evidence: Missouri City general/vacancy roles, scoped tax factual/link review, insurance/mortgage-release seller paths. No automatic lengthening, unapproved live rewrite, consolidation or manual indexing.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-15.json`; W51 remains partial and retryable. Actual December14 partial owner report delivery confirmed, no duplicate alert or dashboard.
+
+
+### December16,2026 — retained acquisition evidence
+
+-0published/1candidate held before generation: required bounded GHL readonly review still returns internal errors after one corrective attempt; no raw private data retained.
+- Retain actual December14 Google subscription refusal without repeated expired-service probing. No direct Google tools exposed; current comparisons/inspections remain unavailable, not zero or deindexed. Preserve actual inspection history and bounded due backlog.
+- Fresh source-opening review preserves existing priorities from dated November evidence: Missouri City general/vacancy roles, scoped tax factual/link review and insurance/mortgage-release seller paths. No automatic lengthening, unapproved live rewrite, consolidation or indexing request.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-16.json`. W51 remains incomplete and retryable; partial report delivered December14. No duplicate owner alert, service purchase, dashboard or schedule.
