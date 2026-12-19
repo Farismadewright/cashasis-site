@@ -494,3 +494,11 @@ Blog GSC Oct25–31:322 impressions/0clicks versus144/0, weighted average positi
 - Retain actual December14 Google subscription refusal without repeated expired-service probes. No direct Google tools exposed; current comparisons/inspections unavailable, not zero or deindexed. Preserve bounded due backlog and actual Google history. Local QA rotates through due pages with oldest local checks plus priority seller paths.
 - Fresh source-opening review preserves priorities from dated November evidence: Missouri City general/vacancy roles, scoped tax factual/link review, insurance/mortgage-release seller paths. No automatic lengthening, live rewrite, consolidation or indexing request.
 - Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-18.json`. W51 remains incomplete and retryable; partial review delivered December14. No duplicate alert, dashboard, purchase or schedule.
+
+
+### December19,2026 — retained acquisition review
+
+-0published/1candidate held before generation: GHL location lookup and one corrective readonly seller-message read returned internal errors; no raw private data retained. Root cause/reauthentication need not established.
+- Retain actual December14 Google subscription refusal without repeated expired-service probes or purchases. No direct Google tools exposed; missing current comparisons/inspections unavailable, not zero or deindexed. Preserve bounded due backlog and actual Google history; rotate local QA through oldest local checks plus priority seller paths.
+- Fresh source-opening review preserves priorities from dated November evidence: Missouri City general/vacancy roles, scoped tax factual/link review, insurance/mortgage-release seller paths. No automatic lengthening, live rewrite, consolidation or indexing request.
+- Existing Lead Acquisition Engine/COO evidence: `automation/blog-publisher/runs/2026-12-19.json`. W51 remains incomplete and retryable; partial review delivered December14. No duplicate alert, dashboard, purchase or schedule.
